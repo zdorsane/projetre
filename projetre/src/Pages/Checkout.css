@@ -1,0 +1,67 @@
+.checkout-page {
+  font-family: Arial, sans-serif;
+  padding: 40px;
+  color: #333;
+}
+
+.checkout-container {
+  max-width: 800px;
+  margin: auto;
+}
+
+h2 {
+  margin-top: 30px;
+}
+
+.billing-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.billing-form input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.order-summary {
+  margin-top: 40px;
+}
+
+.order-summary table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.order-summary th, .order-summary td {
+  text-align: left;
+  padding: 10px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.payment-info {
+  background: #f9f9f9;
+  padding: 15px;
+  border: 1px solid #ddd;
+  margin-top: 20px;
+}
+
+.place-order-btn {
+  margin-top: 20px;
+  background-color: #e17c3a;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  display: block;
+  margin-left: auto; /* pousse le bouton à droite */
+}
+
+.place-order-btn:hover {
+  background-color: #cc6d32;
+}
+
